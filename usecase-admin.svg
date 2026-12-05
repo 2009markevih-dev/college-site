@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial, sans-serif" font-size="14">
+<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#333"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#333"/></marker></defs>
+<rect width="1000" height="640" fill="#fff"/>
+<rect x="210" y="20" width="770" height="600" rx="6" fill="none" stroke="#333"/><text x="595.0" y="46" text-anchor="middle" font-size="16" fill="#111">Адмін-панель</text>
+<text x="80" y="282" text-anchor="middle" font-size="14" fill="#111">Адміністратор</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="80" cy="302" r="11"/><path d="M80 313V342M62 324H98M80 342L65 366M80 342L95 366"/></g>
+<path d="M106 312L245 105" fill="none" stroke="#333" stroke-width="1.2"/>
+<ellipse cx="360" cy="105" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="360" y="101" text-anchor="middle" font-size="14" fill="#111">Додати інформацію</text><text x="360" y="119" text-anchor="middle" font-size="14" fill="#111">сайту</text>
+<path d="M475 105L705 313" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M106 318L245 220" fill="none" stroke="#333" stroke-width="1.2"/>
+<ellipse cx="360" cy="220" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="360" y="216" text-anchor="middle" font-size="14" fill="#111">Редагувати</text><text x="360" y="234" text-anchor="middle" font-size="14" fill="#111">інформацію сайту</text>
+<path d="M475 220L705 324" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M106 324L245 335" fill="none" stroke="#333" stroke-width="1.2"/>
+<ellipse cx="360" cy="335" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="360" y="331" text-anchor="middle" font-size="14" fill="#111">Видалити</text><text x="360" y="349" text-anchor="middle" font-size="14" fill="#111">інформацію сайту</text>
+<path d="M475 335L705 335" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M106 330L245 450" fill="none" stroke="#333" stroke-width="1.2"/>
+<ellipse cx="360" cy="450" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="360" y="446" text-anchor="middle" font-size="14" fill="#111">Додати останню</text><text x="360" y="464" text-anchor="middle" font-size="14" fill="#111">подію</text>
+<path d="M475 450L705 346" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M106 336L245 565" fill="none" stroke="#333" stroke-width="1.2"/>
+<ellipse cx="360" cy="565" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="360" y="561" text-anchor="middle" font-size="14" fill="#111">Керувати розкладом</text><text x="360" y="579" text-anchor="middle" font-size="14" fill="#111">занять</text>
+<path d="M475 565L705 357" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<ellipse cx="820" cy="335" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="820" y="331" text-anchor="middle" font-size="14" fill="#111">Увійти в адмін-панель</text><text x="820" y="349" text-anchor="middle" font-size="14" fill="#111">(логін і пароль)</text>
+<text x="820" y="400" text-anchor="middle" font-size="12" fill="#111">«include»: усі дії</text>
+<text x="820" y="417" text-anchor="middle" font-size="12" fill="#111">лише після входу</text>
+</svg>
