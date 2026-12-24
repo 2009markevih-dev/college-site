@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="772" viewBox="0 0 1000 772" font-family="Arial, sans-serif" font-size="14">
+<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#333"/></marker></defs>
+<rect width="1000" height="772" fill="#fff"/><rect x="190" y="20" width="790" height="732" rx="6" fill="none" stroke="#333"/>
+<text x="585" y="46" text-anchor="middle" font-size="16" fill="#111">Плитка «Студенту»: навчання</text>
+<text x="80" y="338" text-anchor="middle" font-size="14" fill="#111">Студент</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="80" cy="358" r="11"/><path d="M80 369V398M62 380H98M80 398L65 422M80 398L95 422"/></g>
+<path d="M106 386L225 386" stroke="#333" stroke-width="1.2" fill="none"/>
+<ellipse cx="335" cy="386" rx="110" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="335" y="382" text-anchor="middle" font-size="14" fill="#111">Відкрити плитку</text><text x="335" y="400" text-anchor="middle" font-size="14" fill="#111">«Студенту»</text>
+<path d="M640 102L441 357.6" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="102" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="107" text-anchor="middle" font-size="14" fill="#111">Переглянути розклад занять</text>
+<text x="615" y="210.60000000000002" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 186L441 366.0" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="186" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="182" text-anchor="middle" font-size="14" fill="#111">Дізнатися про навчання з</text><text x="790" y="200" text-anchor="middle" font-size="14" fill="#111">практикою на підприємстві</text>
+<text x="615" y="261.0" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 270L441 374.4" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="270" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="275" text-anchor="middle" font-size="14" fill="#111">Дізнатися про практику студентів</text>
+<text x="615" y="311.4" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 354L441 382.8" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="354" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="350" text-anchor="middle" font-size="14" fill="#111">Переглянути індивідуальний план</text><text x="790" y="368" text-anchor="middle" font-size="14" fill="#111">і самостійну роботу</text>
+<text x="615" y="361.8" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 438L441 391.2" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="438" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="434" text-anchor="middle" font-size="14" fill="#111">Дізнатися про навчання в іншому</text><text x="790" y="452" text-anchor="middle" font-size="14" fill="#111">закладі або за кордоном</text>
+<text x="615" y="412.2" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 522L441 399.6" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="522" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="527" text-anchor="middle" font-size="14" fill="#111">Знайти курси та тренінги</text>
+<text x="615" y="462.6" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 606L441 408.0" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="606" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="611" text-anchor="middle" font-size="14" fill="#111">Дізнатися про мову навчання</text>
+<text x="615" y="513.0" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 690L441 416.4" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="690" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="686" text-anchor="middle" font-size="14" fill="#111">Переглянути програму</text><text x="790" y="704" text-anchor="middle" font-size="14" fill="#111">Міністерства у справах ветеранів</text>
+<text x="615" y="563.4" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<text x="585" y="742" text-anchor="middle" font-size="12" fill="#111">Спочатку відкривається плитка, потім вибирається підрозділ</text>
+</svg>

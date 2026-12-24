@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="436" viewBox="0 0 1000 436" font-family="Arial, sans-serif" font-size="14">
+<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#333"/></marker></defs>
+<rect width="1000" height="436" fill="#fff"/><rect x="190" y="20" width="790" height="396" rx="6" fill="none" stroke="#333"/>
+<text x="585" y="46" text-anchor="middle" font-size="16" fill="#111">Плитка «Коледж»: інформація про коледж</text>
+<text x="80" y="170" text-anchor="middle" font-size="14" fill="#111">Відвідувач</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="80" cy="190" r="11"/><path d="M80 201V230M62 212H98M80 230L65 254M80 230L95 254"/></g>
+<path d="M106 218L225 218" stroke="#333" stroke-width="1.2" fill="none"/>
+<ellipse cx="335" cy="218" rx="110" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="335" y="214" text-anchor="middle" font-size="14" fill="#111">Відкрити плитку</text><text x="335" y="232" text-anchor="middle" font-size="14" fill="#111">«Коледж»</text>
+<path d="M640 102L441 206.4" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="102" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="98" text-anchor="middle" font-size="14" fill="#111">Переглянути приміщення</text><text x="790" y="116" text-anchor="middle" font-size="14" fill="#111">та обладнання коледжу</text>
+<text x="615" y="143.4" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 186L441 214.8" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="186" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="182" text-anchor="middle" font-size="14" fill="#111">Переглянути правила навчання</text><text x="790" y="200" text-anchor="middle" font-size="14" fill="#111">на денному відділенні</text>
+<text x="615" y="193.8" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 270L441 223.2" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="270" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="275" text-anchor="middle" font-size="14" fill="#111">Дізнатися про наглядову раду</text>
+<text x="615" y="244.2" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<path d="M640 354L441 231.6" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
+<ellipse cx="790" cy="354" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="350" text-anchor="middle" font-size="14" fill="#111">Переглянути партнерів</text><text x="790" y="368" text-anchor="middle" font-size="14" fill="#111">та роботодавців</text>
+<text x="615" y="294.6" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<text x="585" y="406" text-anchor="middle" font-size="12" fill="#111">Спочатку відкривається плитка, потім вибирається підрозділ</text>
+</svg>
