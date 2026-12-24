@@ -9,7 +9,7 @@
 <ellipse cx="790" cy="102" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="98" text-anchor="middle" font-size="14" fill="#111">Переглянути приміщення</text><text x="790" y="116" text-anchor="middle" font-size="14" fill="#111">та обладнання коледжу</text>
 <text x="615" y="143.4" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
 <path d="M640 186L441 214.8" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
-<ellipse cx="790" cy="186" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="182" text-anchor="middle" font-size="14" fill="#111">Переглянути правила навчання</text><text x="790" y="200" text-anchor="middle" font-size="14" fill="#111">на денному відділенні</text>
+<ellipse cx="790" cy="186" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="182" text-anchor="middle" font-size="14" fill="#111">Переглянути правила навчання</text><text x="790" y="200" text-anchor="middle" font-size="14" fill="#111">на денній формі навчання</text>
 <text x="615" y="193.8" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
 <path d="M640 270L441 223.2" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" fill="none" marker-end="url(#open)"/>
 <ellipse cx="790" cy="270" rx="150" ry="33" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="790" y="275" text-anchor="middle" font-size="14" fill="#111">Дізнатися про наглядову раду</text>
