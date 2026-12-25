@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" font-family="Arial, sans-serif" font-size="14">
-<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#333"/></marker>
-<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#333"/></marker></defs>
-<rect width="1000" height="620" fill="#fff"/>
-<rect x="330" y="20" width="650" height="580" rx="6" fill="none" stroke="#333"/><text x="655.0" y="46" text-anchor="middle" font-size="16" fill="#111">Вебсайт коледжу</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" font-family="Arial, sans-serif" font-size="14">
+<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#333"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L11 6L1 11z" fill="#fff" stroke="#333"/></marker></defs>
+<rect width="1000" height="660" fill="#fff"/>
+<rect x="330" y="20" width="650" height="620" rx="6" fill="none" stroke="#333"/><text x="655.0" y="46" text-anchor="middle" font-size="16" fill="#111">Вебсайт коледжу</text>
 <text x="65" y="62" text-anchor="middle" font-size="14" fill="#111">Абітурієнт</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="65" cy="82" r="11"/><path d="M65 93V122M47 104H83M65 122L50 146M65 122L80 146"/></g>
 <text x="65" y="262" text-anchor="middle" font-size="14" fill="#111">Студент</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="65" cy="282" r="11"/><path d="M65 293V322M47 304H83M65 322L50 346M65 322L80 346"/></g>
 <text x="65" y="462" text-anchor="middle" font-size="14" fill="#111">Викладач</text><g stroke="#111" stroke-width="2" fill="none"><circle cx="65" cy="482" r="11"/><path d="M65 493V522M47 504H83M65 522L50 546M65 522L80 546"/></g>
@@ -17,17 +16,20 @@
 <ellipse cx="475" cy="100" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="475" y="96" text-anchor="middle" font-size="14" fill="#111">Відкрити головну</text><text x="475" y="114" text-anchor="middle" font-size="14" fill="#111">сторінку</text>
 <ellipse cx="475" cy="215" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="475" y="211" text-anchor="middle" font-size="14" fill="#111">Натиснути на плитку</text><text x="475" y="229" text-anchor="middle" font-size="14" fill="#111">та вибрати підрозділ</text>
 <ellipse cx="475" cy="350" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="475" y="346" text-anchor="middle" font-size="14" fill="#111">Переглянути</text><text x="475" y="364" text-anchor="middle" font-size="14" fill="#111">останні новини</text>
-<ellipse cx="475" cy="490" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="475" y="486" text-anchor="middle" font-size="14" fill="#111">Переглянути</text><text x="475" y="504" text-anchor="middle" font-size="14" fill="#111">розклад занять</text>
-<ellipse cx="830" cy="310" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="315" text-anchor="middle" font-size="14" fill="#111">Гортати слайдер фото</text>
-<ellipse cx="830" cy="390" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="386" text-anchor="middle" font-size="14" fill="#111">Відкрити фото</text><text x="830" y="404" text-anchor="middle" font-size="14" fill="#111">на весь екран</text>
-<ellipse cx="830" cy="460" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="465" text-anchor="middle" font-size="14" fill="#111">Вибрати групу</text>
-<ellipse cx="830" cy="545" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="550" text-anchor="middle" font-size="14" fill="#111">Вибрати дату заняття</text>
-<path d="M716 314L590 345" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M716 386L590 356" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M590 483L715 462" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<path d="M587 500L718 541" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
-<text x="650" y="314" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
-<text x="650" y="392" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
-<text x="645" y="458" text-anchor="middle" font-size="12" fill="#111">«include»</text>
-<text x="635" y="540" text-anchor="middle" font-size="12" fill="#111">«include»</text>
+<ellipse cx="475" cy="490" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="475" y="477" text-anchor="middle" font-size="14" fill="#111">Переглянути розклад</text><text x="475" y="495" text-anchor="middle" font-size="14" fill="#111">(занять, екзаменів,</text><text x="475" y="513" text-anchor="middle" font-size="14" fill="#111">консультацій)</text>
+<ellipse cx="830" cy="290" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="295" text-anchor="middle" font-size="14" fill="#111">Гортати слайдер фото</text>
+<ellipse cx="830" cy="360" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="356" text-anchor="middle" font-size="14" fill="#111">Відкрити фото</text><text x="830" y="374" text-anchor="middle" font-size="14" fill="#111">на весь екран</text>
+<ellipse cx="830" cy="450" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="455" text-anchor="middle" font-size="14" fill="#111">Вибрати вид розкладу</text>
+<ellipse cx="830" cy="525" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="530" text-anchor="middle" font-size="14" fill="#111">Вибрати групу</text>
+<ellipse cx="830" cy="600" rx="115" ry="32" fill="#eef4fd" stroke="#2a6fc9" stroke-width="1.5"/><text x="830" y="605" text-anchor="middle" font-size="14" fill="#111">Вибрати дату</text>
+<path d="M716 296L590 342" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M716 366L590 356" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M590 480L716 454" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M592 492L716 524" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M586 504L718 596" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="652" y="308" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<text x="652" y="372" text-anchor="middle" font-size="12" fill="#111">«extend»</text>
+<text x="652" y="458" text-anchor="middle" font-size="12" fill="#111">«include»</text>
+<text x="652" y="517" text-anchor="middle" font-size="12" fill="#111">«include»</text>
+<text x="640" y="572" text-anchor="middle" font-size="12" fill="#111">«include»</text>
 </svg>
