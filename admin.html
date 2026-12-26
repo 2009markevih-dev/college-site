@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Адмін-панель — РКЕПФК</title>
+<script>try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main id="main">
+  <div class="wrap">
+    <h1 class="page">Адмін-панель</h1>
+
+    <!-- вхід -->
+    <section id="login" class="card pad" style="max-width:420px">
+      <form id="login-form">
+        <label for="u">Логін</label><input type="text" id="u" autocomplete="username" required>
+        <label for="p">Пароль</label><input type="password" id="p" autocomplete="current-password" required>
+        <p id="login-err" style="color:var(--red);display:none">Невірний логін або пароль</p>
+        <p><button class="btn" type="submit">Увійти</button></p>
+        <p class="note">Демо-вхід для верстки: логін <b>admin</b>, пароль <b>admin</b>. На справжньому сайті вхід перевірятиме сервер.</p>
+      </form>
+    </section>
+
+    <!-- панель після входу -->
+    <section id="panel-admin" hidden>
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+        <div class="tabs" role="tablist" id="tabs">
+          <button role="tab" aria-selected="true" data-t="ev">Додати останню подію</button>
+          <button role="tab" aria-selected="false" data-t="evl">Події</button>
+          <button role="tab" aria-selected="false" data-t="sc">Розклад</button>
+          <button role="tab" aria-selected="false" data-t="gr">Групи</button>
+        </div>
+        <button class="btn ghost" id="logout">Вийти</button>
+      </div>
+
+      <!-- додати / редагувати подію -->
+      <div class="card pad tab" id="t-ev">
+        <h2 id="ev-h" style="margin-top:0">Додати останню подію</h2>
+        <form id="ev-form">
+          <label for="ev-title">Заголовок</label><input type="text" id="ev-title" required maxlength="150">
+          <label for="ev-text">Опис</label><textarea id="ev-text" required></textarea>
+          <label for="ev-photos">Фото (необов’язково, можна кілька)</label>
+          <input type="file" id="ev-photos" accept="image/jpeg,image/png,image/webp" multiple>
+          <div class="previews" id="ev-prev"></div>
+          <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Зберегти</button><button class="btn ghost" type="button" id="ev-cancel" hidden>Скасувати редагування</button></p>
+        </form>
+      </div>
+
+      <!-- список подій -->
+      <div class="card pad tab" id="t-evl" hidden><h2 style="margin-top:0">Події</h2><ul class="list" id="ev-list"></ul></div>
+
+      <!-- розклад -->
+      <div class="card pad tab" id="t-sc" hidden>
+        <h2 style="margin-top:0" id="sc-h">Керування розкладом</h2>
+        <form id="sc-form">
+          <div class="row three">
+            <div><label for="sc-type">Вид розкладу</label>
+              <select id="sc-type"><option value="lesson">Заняття</option><option value="exam">Екзамен</option><option value="consult">Консультація до екзамену</option></select></div>
+            <div><label for="sc-group">Група</label><select id="sc-group"></select></div>
+            <div><label for="sc-date">Дата</label><input type="date" id="sc-date" required></div>
+          </div>
+          <div class="row two">
+            <div><label for="sc-time">Час</label><input type="time" id="sc-time"></div>
+            <div><label for="sc-title">Назва (предмет)</label><input type="text" id="sc-title" required></div>
+          </div>
+          <label class="check" id="sc-state-wrap" hidden><input type="checkbox" id="sc-state"> Державний екзамен</label>
+          <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Зберегти</button><button class="btn ghost" type="button" id="sc-cancel" hidden>Скасувати редагування</button></p>
+        </form>
+        <p class="note">Заняття автоматично видаляються через два з половиною місяці після додавання. Екзамени й консультації не видаляються автоматично.</p>
+        <ul class="list" id="sc-list"></ul>
+      </div>
+
+      <!-- групи -->
+      <div class="card pad tab" id="t-gr" hidden>
+        <h2 style="margin-top:0">Групи коледжу</h2>
+        <form id="gr-form" style="display:flex;gap:10px;flex-wrap:wrap"><input type="text" id="gr-name" placeholder="Назва групи" required style="max-width:260px"><button class="btn" type="submit">Додати групу</button></form>
+        <ul class="list" id="gr-list"></ul>
+      </div>
+    </section>
+  </div>
+</main>
+<div class="toast" id="toast" hidden></div>
+<div id="site-footer"></div>
+<script src="js/nav-data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
